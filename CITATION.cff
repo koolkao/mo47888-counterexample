@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this counterexample, please cite it as below."
+title: "A counterexample to MathOverflow question 47888 on multinomial expectations of monotone maps (with a Lean 4 proof)"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    affiliation: Stanford University
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/mo47888-counterexample"
+keywords: [counterexample, monotone operators, multinomial distribution, Bernstein polynomials, Lean 4, Mathlib, MathOverflow]
+references:
+  - type: generic
+    title: "Monotonicity of multinomial expectation of a monotone map (MathOverflow question 47888)"
+    authors: [{name: daizhuo}]
+    url: "https://mathoverflow.net/questions/47888"

@@ -1,0 +1,11 @@
+Build log: Lean v4.33.1 / Mathlib 0df444a (formal-conjectures 9097e2f pinned environment), 2026-11-27T02:38Z
+$ lake env lean MO47888Counterexample.lean  (with an appended #print axioms MO47888.not_conjecture)
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MO47888.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO47888.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ python3 verify.py
+== max-affine gradient p = (0, Fraction(1, 2), Fraction(1, 2)) q = (1, 0, 0)
+  monotone on [-4,4]^3: True
+  n = 1: closed form -1 | enumeration -1 | ordered outcomes (Lean encoding) -1
+all assertions passed
