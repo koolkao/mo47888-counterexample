@@ -4,7 +4,7 @@ title: "A counterexample to MathOverflow question 47888 on multinomial expectati
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/mo47888-counterexample"

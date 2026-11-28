@@ -1,7 +1,7 @@
 {
   "title": "A counterexample to MathOverflow question 47888 on multinomial expectations of monotone maps (with a Lean 4 proof)",
   "upload_type": "software",
-  "creators": [{"name": "Kao, Ming-Chih", "affiliation": "Stanford University"}],
+  "creators": [{"name": "Kao, Ming-Chih", "orcid": "0000-0001-7274-9430"}],
   "description": "The 2010 MathOverflow question 47888 (daizhuo) asks whether, for a monotone map f: Z^k -> R^k, the multinomial expectation g(p) = E f(X), X ~ Multinomial(n, p), is monotone on the simplex. We give a counterexample with k = 3 that fails for every n >= 1. The value (p - q)·(g(p) - g(q)) equals -P(Binomial(n, 1/4) > n/2) < 0, checked exactly for n = 1..12. A machine-checked Lean 4 / Mathlib proof covers n = 1, with axioms propext, Classical.choice and Quot.sound only. Novelty: no prior resolution was found in the sources searched; the mechanism is elementary and may be folklore.",
   "license": "Apache-2.0",
   "keywords": ["counterexample", "monotone operators", "multinomial distribution", "Lean 4", "MathOverflow"],
